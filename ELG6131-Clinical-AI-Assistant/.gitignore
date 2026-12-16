@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.vite/
+
+# Eval harness outputs (regenerated)
+backend/scripts/eval_output/
+
+# Local clutter / not part of deliverable
+_partner_zip/
+AI triage/
+*.zip
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+.claude/
